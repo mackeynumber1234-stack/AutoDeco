@@ -1,0 +1,62 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091"
+	},
+	"version": "v1.0.0-beta.1",
+	"id": "yourname.spec-auto-deco",
+	"name": "Spec Auto Deco",
+	"developer": "YourName",
+	"description": "Decorate your level by chatting with an AI. Attach a picture to copy its style.",
+	"tags": ["editor", "enhancement", "interface", "utility"],
+	"settings": {
+		"api-key": {
+			"type": "string",
+			"name": "API Key",
+			"description": "Your Anthropic API key (sk-ant-...). Stored in plain text in this mod's save data, so never share your save folder.",
+			"default": ""
+		},
+		"model": {
+			"type": "string",
+			"name": "Model",
+			"description": "Model used for the chat. Any Anthropic Messages API model name works.",
+			"default": "claude-sonnet-5-5"
+		},
+		"api-url": {
+			"type": "string",
+			"name": "API URL",
+			"description": "Messages API endpoint. Only change this if you use a proxy that speaks the same format.",
+			"default": "https://api.anthropic.com/v1/messages"
+		},
+		"max-objects": {
+			"type": "int",
+			"name": "Max Objects Per Result",
+			"description": "Hard cap on how many decoration objects a single result may place.",
+			"default": 700,
+			"min": 50,
+			"max": 5000
+		},
+		"color-channel-start": {
+			"type": "int",
+			"name": "First Color Channel",
+			"description": "The palette uses up to 6 consecutive color channels starting here. Pick channels your level does not already use.",
+			"default": 940,
+			"min": 1,
+			"max": 990
+		},
+		"show-main-menu-button": {
+			"type": "bool",
+			"name": "Main Menu Button",
+			"description": "Show the Auto Deco button on the main menu.",
+			"default": true
+		},
+		"show-editor-button": {
+			"type": "bool",
+			"name": "Editor Buttons",
+			"description": "Show the Auto Deco button in the editor and the editor pause menu.",
+			"default": true
+		}
+	}
+}
